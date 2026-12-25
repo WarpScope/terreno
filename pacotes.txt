@@ -1,0 +1,4 @@
+# site folder  sha256 of the package  files  address
+# One line per package. A published folder is never rewritten: new data is a new folder (lua/v3),
+# and an old one only leaves after no published app asks for it.
+lua/v2  11efcca9d84e54722b3b9bc40d4add9469050d021a791cea6d3e8ad062ae1630  3393  https://github.com/WarpScope/terreno/releases/download/lua-v2/lua-lola-lroc-n0-3.tar

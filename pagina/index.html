@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terreno: the whole Moon in height and colour tiles</title>
+<meta name="description" content="Open terrain tiles of the Moon, made from NASA Lunar Reconnaissance Orbiter measurements.">
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0 auto; max-width: 46rem; padding: 2rem 1.25rem 4rem; font: 1rem/1.6 system-ui, sans-serif; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .75rem; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 .5rem; }
+img { display: block; width: 100%; height: auto; margin: 1.5rem 0 .5rem; }
+small { display: block; opacity: .75; }
+code { font-size: .92em; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<h1>The whole Moon in height and colour tiles</h1>
+<p>Open terrain tiles made from measurements of NASA's Lunar Reconnaissance Orbiter. Any map, globe, game or classroom project can use them.</p>
+<p lang="pt-BR">Ladrilhos abertos com o relevo e a cor da Lua inteira, feitos de medidas da sonda LRO, da NASA. Qualquer projeto pode usar, com crédito.</p>
+<img src="previa.jpg" width="1280" height="640" alt="Map of the whole Moon, north up, near side in the centre">
+<small>The colour tiles of level 0, side by side. Longitude 0° is in the centre.</small>
+
+<h2>Get the data</h2>
+<p>Download the <a href="https://github.com/WarpScope/terreno/releases/tag/lua-v2">release package</a> (213 MB) and serve your own copy. This page is not a public tile server. To check a copy, use the <a href="lua/v2/indice.json">index</a> and the <a href="lua/v2.sha256">sha256 of every file</a>.</p>
+
+<h2>Format</h2>
+<ul>
+<li>Height: <code>lua/v2/altura/{level}/{row}/{column}.webp</code>, levels 0 to 3 (8 to 64 pixels per degree).</li>
+<li>Colour: <code>lua/v2/cor/{level}/{row}/{column}.webp</code>, levels 0 to 2, sRGB.</li>
+<li>Equirectangular grid, 45° per tile at level 0, half at each next level. Row 0 starts at 90° N and column 0 at 180° W.</li>
+<li>Lossless WebP, 362 × 362 pixels, with a 1-pixel border from the neighbours.</li>
+<li>Metres above the 1737.4 km sphere: <code>(R × 256 + G) × B × 0.5 − 10000</code>.</li>
+</ul>
+<p>Processing steps and limits are in the <a href="https://github.com/WarpScope/terreno#readme">project documentation</a>. Made for display and education: for science, use the original data.</p>
+
+<h2>Credit and license</h2>
+<p>Source: NASA's Scientific Visualization Studio (<a href="https://svs.gsfc.nasa.gov/4720">CGI Moon Kit</a>, Ernie Wright and Noah Petro). LRO data: LOLA (NASA/GSFC, MIT) and LROC WAC (NASA/GSFC/Arizona State University). NASA has not reviewed or endorsed this project, which claims no rights over the source material.</p>
+<p>WarpScope's own contribution is under <a href="LICENSE">CC BY 4.0</a>. <a href="https://warpscope.github.io/">WarpScope</a> is the first project that reads these tiles.</p>
+</body>
+</html>
