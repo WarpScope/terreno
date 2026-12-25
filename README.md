@@ -30,7 +30,7 @@ A published folder is never rewritten. New data gets a new folder.
 | [`lroc_color_poles_8k.tif`](https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/lroc_color_poles_8k.tif), CGI Moon Kit, from the LROC WAC Hapke-normalized mosaic | brightness from 50° S to 50° N |
 | [`ldam_10_float.img`](https://imbrium.mit.edu/DATA/LOLA_GDR/CYLINDRICAL/FLOAT_IMG/LDAM_10_FLOAT.IMG), LOLA, PDS data set LRO-L-LOLA-4-GDR-V1.0 | brightness beyond 58°, blended from 50° |
 
-- **Height:** north–south laser-track stripes were reduced (4 to 14 m RMS). Coarser levels are averages. Heights are rounded to a step of 0.5 to 5 m, chosen per tile. No relief was added.
+- **Height:** north–south laser-track stripes were reduced (4 to 14 m RMS). Coarser levels are averages. Heights are rounded to a step chosen per tile: 0.5 to 5 m at level 3, up to 8 m at level 2 and up to 16 m at levels 0 and 1. No relief was added.
 - **Colour:** one brightness channel with a single average lunar tint, not a per-pixel colour measurement. Polar laser brightness was smoothed over 4 km and scaled to match the camera mosaic.
 
 Made for display and education. For science, use the original data. Don't use it for navigation.
